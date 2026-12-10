@@ -4,3 +4,4 @@ git commit -m 'Message' - save the staged changes (single quotes)
 git push - send your commits up to GitHub
 git log --oneline - see your commit history
 git pull - grab the latest from GitHub before you start, if you ever work from two places
+git clone - copy a remote repo to your machine
