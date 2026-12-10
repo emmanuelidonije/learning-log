@@ -1,0 +1,6 @@
+git status - what changed, what's staged, what's untracked
+git add <file> - stage a file for the next commit
+git commit -m 'Message' - save the staged changes (single quotes)
+git push - send your commits up to GitHub
+git log --oneline - see your commit history
+git pull - grab the latest from GitHub before you start, if you ever work from two places
