@@ -6,5 +6,6 @@
 | 2026-12-09 | 1.5   | Day 2 - Command line: 20 file tasks                 | learning-long |
 | 2026-12-10 | 1.5   | Day 3 - Git & GitHub: clone, .gitignore, 10 commits | learning-log  |
 | 2026-12-11 | 1.5   | Day 4 - Typing & workflow: shortcuts, tracker       | learning-log  |
+| 2026-12-12 | 2.0   | Day 5 - Phase 0 test + HTML/CSS basics              | html-practice |
 
-Total so far: 6 hours
+Total so far: 8 hours
