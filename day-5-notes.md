@@ -6,3 +6,4 @@
 - Got some interesting hands on knowledge on forms in HTML and how for/id work
 - Built a basic three page html website with a booking form (went no where)
 - Learned the basics of a navigation bar and how to style it
+- End of session quiz 4/5

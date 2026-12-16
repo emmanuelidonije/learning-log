@@ -8,5 +8,6 @@
 | 2026-12-11 | 1.5   | Day 4 - Typing & workflow: shortcuts, tracker         | learning-log  |
 | 2026-12-12 | 2.0   | Day 5 - Phase 0 test + HTML/CSS basics                | html-practice |
 | 2026-12-14 | 0.5   | Day 6 - Flexbox layout: service cards, header, footer | html-practice |
+| 2026-12-15 | 1.0   | Day 7 - Flexbox Part 2                                | html-practice |
 
-Total so far: 8.5 hours
+Total so far: 9.5 hours
