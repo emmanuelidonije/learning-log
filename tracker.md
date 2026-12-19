@@ -1,14 +1,15 @@
 # Study Tracker
 
-| Date       | Hours | Topic                                                 | Project       | End Quiz |
-| ---------- | ----- | ----------------------------------------------------- | ------------- | -------- |
-| 2026-12-08 | 1.5   | Day 1 - Setup: VS Code, Git, Node, first commits      | learning-long | 5/5      |
-| 2026-12-09 | 1.5   | Day 2 - Command line: 20 file tasks                   | learning-long | 4/5      |
-| 2026-12-10 | 1.5   | Day 3 - Git & GitHub: clone, .gitignore, 10 commits   | learning-log  | 5/5      |
-| 2026-12-11 | 1.5   | Day 4 - Typing & workflow: shortcuts, tracker         | learning-log  | 5/5      |
-| 2026-12-12 | 2.0   | Day 5 - Phase 0 test + HTML/CSS basics                | html-practice | 4/5      |
-| 2026-12-14 | 0.5   | Day 6 - Flexbox layout: service cards, header, footer | html-practice | 4/5      |
-| 2026-12-15 | 1.0   | Day 7 - Flexbox Part 2                                | html-practice | 3/5      |
-| 2026-12-17 | 0.5   | Day 8 - Grid: fr, auto-fit/minmax, span               | html-practice | 4/5      |
+| Date       | Hours | Topic                                                    | Project       | End Quiz |
+| ---------- | ----- | -------------------------------------------------------- | ------------- | -------- |
+| 2026-12-08 | 1.5   | Day 1 - Setup: VS Code, Git, Node, first commits         | learning-long | 5/5      |
+| 2026-12-09 | 1.5   | Day 2 - Command line: 20 file tasks                      | learning-long | 4/5      |
+| 2026-12-10 | 1.5   | Day 3 - Git & GitHub: clone, .gitignore, 10 commits      | learning-log  | 5/5      |
+| 2026-12-11 | 1.5   | Day 4 - Typing & workflow: shortcuts, tracker            | learning-log  | 5/5      |
+| 2026-12-12 | 2.0   | Day 5 - Phase 0 test + HTML/CSS basics                   | html-practice | 4/5      |
+| 2026-12-14 | 0.5   | Day 6 - Flexbox layout: service cards, header, footer    | html-practice | 4/5      |
+| 2026-12-15 | 1.0   | Day 7 - Flexbox Part 2                                   | html-practice | 3/5      |
+| 2026-12-17 | 0.5   | Day 8 - Grid: fr, auto-fit/minmax, span                  | html-practice | 4/5      |
+| 2026-12-18 | 0.75  | Day 9 - Floating badge, sticky header, fixed Book button | html-practice | 3/5      |
 
-Total so far: 10 hours
+Total so far: 10.75 hours
