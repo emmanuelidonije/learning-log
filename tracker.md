@@ -13,5 +13,6 @@
 | 2026-12-18 | 0.75  | Day 9 - Floating badge, sticky header, fixed Book button                               | html-practice | 3/5      |
 | 2026-12-20 | 1.0   | Day 10 - Responsive: viewport meta, media queries, clamp, auto-fit.                    | html-practice | 3.5/5    |
 | 2026-12-21 | 1.5   | Day 11 - Clone: structure 1st, class syntax, aspect-ratio, no broken-img placeholders. | landing-clone | 6.5/7    |
+| 2026-12-22 | 1.35  | Day 12 - Hero: clip-path, fixed button, keyframe carousel, reduced motion.             | landing-clone | 5.5/7    |
 
-Total so far: 13.25 hours
+Total so far: 14.6 hours
