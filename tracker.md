@@ -14,5 +14,6 @@
 | 2026-12-20 | 1.0   | Day 10 - Responsive: viewport meta, media queries, clamp, auto-fit.                    | html-practice | 3.5/5    |
 | 2026-12-21 | 1.5   | Day 11 - Clone: structure 1st, class syntax, aspect-ratio, no broken-img placeholders. | landing-clone | 6.5/7    |
 | 2026-12-22 | 1.35  | Day 12 - Hero: clip-path, fixed button, keyframe carousel, reduced motion.             | landing-clone | 5.5/7    |
+| 2026-12-24 | 3.0   | Day 13 - Sections: vertical headings, grid rail, pseudo-element band, transitions.     | landing-clone | 7/7      |
 
-Total so far: 14.6 hours
+Total so far: 17.6 hours
