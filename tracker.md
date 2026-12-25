@@ -15,5 +15,6 @@
 | 2026-12-21 | 1.5   | Day 11 - Clone: structure 1st, class syntax, aspect-ratio, no broken-img placeholders. | landing-clone | 6.5/7    |
 | 2026-12-22 | 1.35  | Day 12 - Hero: clip-path, fixed button, keyframe carousel, reduced motion.             | landing-clone | 5.5/7    |
 | 2026-12-24 | 3.0   | Day 13 - Sections: vertical headings, grid rail, pseudo-element band, transitions.     | landing-clone | 7/7      |
+| 2026-12-25 | 2.0   | Day 14 - Catalog: overflow row, object-fit, hover zoom, edge bleed.                    | landing-clone | 7/7      |
 
-Total so far: 17.6 hours
+Total so far: 19.6 hours
