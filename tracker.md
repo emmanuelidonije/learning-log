@@ -19,5 +19,6 @@
 | 2026-12-26 | 2.0   | Day 15 - Salon/Staff rows, shared classes, margin vs transform.                        | landing-clone | 6/7      |
 | 2026-12-29 | 2.0   | Day 16 - MEDIA/footer done, inset frames, scenarios started.                           | landing-clone | 5/7      |
 | 2026-12-30 | 1.25  | Day 17 - Mobile pass 375px, media query system, specificity retargets.                 | landing-clone | 5.5/7    |
+| 2026-12-31 | 1.5   | Day 18 - Cleave Studios rebrand, audit fixes, weeks 3–4 done.                          | landing-clone | 6/7      |
 
-Total so far: 24.85 hours
+Total so far: 26.35 hours
